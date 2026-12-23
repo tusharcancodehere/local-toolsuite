@@ -1,0 +1,14 @@
+{
+  "name": "toolsuite-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "100% local privacy-preserving ToolSuite with offline PostgreSQL persistence and local compute engine",
+  "scripts": {
+    "server": "npm.cmd --prefix server start",
+    "client": "npm.cmd --prefix client run dev",
+    "build:client": "npm.cmd --prefix client run build",
+    "preview:client": "npm.cmd --prefix client run preview",
+    "build:rust": "cargo build --release --manifest-path rust-engine/Cargo.toml",
+    "rust": "cargo run --release --manifest-path rust-engine/Cargo.toml"
+  }
+}
